@@ -30,18 +30,5 @@ Web3 founders and hackathon builders often spend days struggling to translate co
 - **Frontend:** React, TypeScript, Tailwind CSS
 - **Icons:** Lucide React
 - **AI Engine:** Google Gemini API (`gemini-3-flash-preview`) with resilient local fallback
-
----
-
-## 🏃 Quick Start
-
-```bash
-# Clone the repository
-git clone [https://github.com/mja2001/LaunchChain-AI.git](https://github.com/mja2001/LaunchChain-AI.git)
-cd LaunchChain-AI
-
-# Install dependencies
-npm install
-
 # Run the development server
 npm run dev
